@@ -1,0 +1,60 @@
+# ================================
+# 行尾规范：统一使用 LF
+# ================================
+* text=auto eol=lf
+
+# Python 源码与脚本文件始终使用 LF
+*.py text eol=lf
+*.pyw text eol=lf
+
+# 配置类文本文件（保持 LF）
+*.txt text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.ini text eol=lf
+*.toml text eol=lf
+*.cfg text eol=lf
+*.csv text eol=lf
+
+# Shell / Batch / PowerShell
+*.sh text eol=lf
+*.bash text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Web / 前端相关文件
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+
+# 项目配置与说明文件
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+LICENSE text eol=lf
+
+# 二进制文件（不要转行）
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.exe binary
+*.dll binary
+*.pyd binary
+*.zip binary
+*.tar.gz binary
+*.rar binary
+*.7z binary
+*.mp4 binary
+*.mp3 binary
+*.avi binary
+*.mov binary
+*.ttf binary
+*.otf binary
+
+# Jupyter Notebook
+*.ipynb text eol=lf
