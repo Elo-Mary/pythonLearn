@@ -1,8 +1,3 @@
-# @Time: 2025/10/9  00:21
-# @Author: sulicat
-# @File: 输入与输出.py
-# @Software: PyCharm
-
 # demo5 ------------输入与输出(上)
 # %方式
 name = "Mike"

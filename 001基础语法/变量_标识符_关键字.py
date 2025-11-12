@@ -1,8 +1,3 @@
-# @Time: 2025/10/9  00:07
-# @Author: sulicat
-# @File: 变量_标识符_关键字.py
-# @Software: PyCharm
-
 # demo3 ------------第一个python程序
 print("hello, world")
 
