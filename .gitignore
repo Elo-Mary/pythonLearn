@@ -164,3 +164,6 @@ cython_debug/
 # secrets/
 # credentials.json
 # local_settings.py
+
+# 忽略个人环境配置
+.env
